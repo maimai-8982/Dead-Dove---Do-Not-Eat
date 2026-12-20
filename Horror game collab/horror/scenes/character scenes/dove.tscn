@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bipk3q510grj7"]
+
+[ext_resource type="Script" uid="uid://cmdauwwmw7m3c" path="res://script/character script/dove.gd" id="1_msjf8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v7hlt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_svtud"]
+
+[node name="Dove" type="CharacterBody2D" unique_id=1065086644]
+script = ExtResource("1_msjf8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=254551586]
+sprite_frames = SubResource("SpriteFrames_v7hlt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1600404032]
+shape = SubResource("RectangleShape2D_svtud")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=319063097]
+zoom = Vector2(3, 3)

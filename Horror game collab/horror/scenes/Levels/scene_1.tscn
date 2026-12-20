@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://e7yklri8cprv"]
+
+[ext_resource type="PackedScene" uid="uid://bipk3q510grj7" path="res://scenes/character scenes/dove.tscn" id="1_l7oke"]
+
+[node name="Scene 1" type="Node2D" unique_id=1392519774]
+
+[node name="background" type="Sprite2D" parent="." unique_id=1074147995]
+
+[node name="Dove" parent="." unique_id=1065086644 instance=ExtResource("1_l7oke")]
+position = Vector2(65, 65)
